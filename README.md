@@ -1,5 +1,7 @@
 # MSL Mod Updates
 
+简体中文 · [English](README.en.md)
+
 这里提供 Stoneshard 模组的远端更新和 HMSL 稳定版下载。
 
 ## 下载 HMSL
